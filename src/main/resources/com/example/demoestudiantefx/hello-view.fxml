@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.demoestudiantefx.HelloController">
+
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <Label text="LISTADO DE ESTUDIANTES" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Nombres:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="txtNombres" GridPane.columnIndex="1" GridPane.rowIndex="0" prefWidth="300"/>
+
+        <Label text="Apellidos:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <TextField fx:id="txtApellidos" GridPane.columnIndex="1" GridPane.rowIndex="1" prefWidth="300"/>
+
+        <Label text="Edad:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <TextField fx:id="txtEdad" GridPane.columnIndex="1" GridPane.rowIndex="2" prefWidth="300"/>
+
+        <Label text="Email:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <TextField fx:id="txtEmail" GridPane.columnIndex="1" GridPane.rowIndex="3" prefWidth="300"/>
+
+        <Label text="Dirección:" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+        <TextField fx:id="txtDireccion" GridPane.columnIndex="1" GridPane.rowIndex="4" prefWidth="300"/>
+    </GridPane>
+
+    <Label fx:id="lblMensaje" style="-fx-text-fill: red; -fx-font-weight: bold;"/>
+
+    <Button text="Guardar Estudiante" onAction="#guardarEstudiante"
+            style="-fx-font-size: 14px; -fx-padding: 10px 20px;"/>
+
+    <TableView fx:id="tablaEstudiantes" prefHeight="300.0" prefWidth="600.0">
+        <columns>
+            <TableColumn fx:id="colNombres" prefWidth="120" text="Nombres"/>
+            <TableColumn fx:id="colApellidos" prefWidth="120" text="Apellidos"/>
+            <TableColumn fx:id="colEdad" prefWidth="60" text="Edad"/>
+            <TableColumn fx:id="colEmail" prefWidth="150" text="Email"/>
+            <TableColumn fx:id="colDireccion" prefWidth="150" text="Dirección"/>
+        </columns>
+    </TableView>
+</VBox>
